@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pagecite</title><link rel="stylesheet" href="style.css"></head>
+<body>
+
+<header><div class="logo">page<b>cite</b></div><span id="stat">Loading filings…</span><span class="pill">model <b id="model">checking</b></span></header>
+<div class="search"><h1>Ask a company filing. Get the page.</h1>
+<div class="bar"><select id="company"></select><input id="q" placeholder="What was Adobe's operating income in FY2015?"><button class="cta" id="find">Find pages</button></div>
+<div class="opts"><div id="modes"><button data-m="dense" class="on">Meaning</button><button data-m="hybrid">Hybrid</button><button data-m="bm25">Keyword</button></div><span id="ms"></span></div></div>
+<main>
+<aside><h2>Benchmark questions</h2><div id="lib"></div></aside>
+<section>
+<div id="gold"></div>
+<div class="answer" id="answerbox" hidden><button class="cta2" id="ask">Answer from these pages</button><div id="ans"></div></div>
+<div id="out"><p class="empty">Choose a benchmark question, or type your own, then press Find pages.</p></div>
+</section>
+</main>
+<div class="proof"><h2>How often is the right page found? 150 real questions</h2><div id="res"></div></div>
+<script src="app.js"></script></body></html>

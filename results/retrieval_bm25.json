@@ -1,0 +1,25 @@
+{
+  "filings": 84,
+  "pages": 12013,
+  "questions": 150,
+  "runs": [
+    {
+      "scope": "all filings",
+      "mode": "bm25",
+      "leaked_pages": 0,
+      "median_ms": 82.0,
+      "page_hit@1": 0.06,
+      "page_hit@5": 0.107,
+      "page_hit@20": 0.16
+    },
+    {
+      "scope": "own company only",
+      "mode": "bm25",
+      "leaked_pages": 0,
+      "median_ms": 103.2,
+      "page_hit@1": 0.08,
+      "page_hit@5": 0.167,
+      "page_hit@20": 0.22
+    }
+  ]
+}

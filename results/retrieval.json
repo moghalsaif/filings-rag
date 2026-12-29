@@ -1,0 +1,61 @@
+{
+  "filings": 84,
+  "pages": 12013,
+  "questions": 150,
+  "runs": [
+    {
+      "scope": "all filings",
+      "mode": "bm25",
+      "leaked_pages": 0,
+      "median_ms": 92.8,
+      "page_hit@1": 0.06,
+      "page_hit@5": 0.107,
+      "page_hit@20": 0.16
+    },
+    {
+      "scope": "all filings",
+      "mode": "dense",
+      "leaked_pages": 0,
+      "median_ms": 3.7,
+      "page_hit@1": 0.167,
+      "page_hit@5": 0.347,
+      "page_hit@20": 0.573
+    },
+    {
+      "scope": "all filings",
+      "mode": "hybrid",
+      "leaked_pages": 0,
+      "median_ms": 95.3,
+      "page_hit@1": 0.073,
+      "page_hit@5": 0.187,
+      "page_hit@20": 0.54
+    },
+    {
+      "scope": "own company only",
+      "mode": "bm25",
+      "leaked_pages": 0,
+      "median_ms": 96.8,
+      "page_hit@1": 0.08,
+      "page_hit@5": 0.167,
+      "page_hit@20": 0.22
+    },
+    {
+      "scope": "own company only",
+      "mode": "dense",
+      "leaked_pages": 0,
+      "median_ms": 1.2,
+      "page_hit@1": 0.187,
+      "page_hit@5": 0.387,
+      "page_hit@20": 0.64
+    },
+    {
+      "scope": "own company only",
+      "mode": "hybrid",
+      "leaked_pages": 0,
+      "median_ms": 76.6,
+      "page_hit@1": 0.093,
+      "page_hit@5": 0.16,
+      "page_hit@20": 0.507
+    }
+  ]
+}
